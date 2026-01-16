@@ -39,3 +39,5 @@ Engineering Student | Web Development Intern
 ##  License
 
 This project is created for **learning and internship purposes only**.
+
+Link of landing Page - http://127.0.0.1:5500/landing_page/index.html#about
