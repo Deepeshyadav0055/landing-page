@@ -40,4 +40,4 @@ Engineering Student | Web Development Intern
 
 This project is created for **learning and internship purposes only**.
 
-Link of landing Page - http://127.0.0.1:5500/landing_page/index.html#about
+Link of landing Page - https://comforting-kitsune-847ad8.netlify.app/
